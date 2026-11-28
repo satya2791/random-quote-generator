@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.title{
+    margin: 20px;
+    text-align: center;
+    font-size: clamp(1.8rem, 8vw, 4.375rem);   /* was 70px */
+}
+
+.btn1,.btn2{
+    margin-top: 20px;
+    padding: 5px 12px;                          /* a bit wider */
+    font-size: 25px;
+    border: 2px solid black;
+    border-radius: 20px;
+    background-color: #1e8e3e;   /* solid green, close to your current one */
+    color: white; 
+    cursor: pointer;                            /* added */
+}
+
+.btn1:hover, .btn2:hover {
+    background-color: #166b2e;   /* darker green on hover */
+}
+.quotations{
+    font-size: clamp(1.2rem, 5vw, 1.875rem);    /* was 30px */
+    text-align: center;
+    border: 2px solid black;
+    margin: 30px 20px;                          /* was 50px */
+    padding: 20px;
+}
+
+/* added: shows when the button is busy */
+.btn1:disabled{
+    opacity: 0.5;
+    cursor: not-allowed;
+}
